@@ -1,0 +1,515 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PORA — Aegean Sea &amp; Plant-Fiber Sponges</title>
+    <meta
+      name="description"
+      content="Sustainably harvested Mediterranean sea sponges and home-compostable plant-pulp kitchen scrubbers. Better sponges for water, soap, and skin."
+    />
+    <meta property="og:title" content="PORA — Better Sponges for Water, Soap &amp; Skin" />
+    <meta
+      property="og:description"
+      content="Hand-harvested Aegean sea sponges and compostable walnut-cellulose scrubbers. Zero polyurethane foam."
+    />
+    <meta property="og:image" content="assets/images/hero-sponges.jpg" />
+    <meta property="og:type" content="website" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=DM+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <!-- Announcement Bar -->
+    <div class="announcement">
+      Free carbon-neutral shipping on orders over $45 <span>&middot;</span> 100% plastic-free packaging
+    </div>
+
+    <!-- Header -->
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="#top" class="brand-mark" aria-label="PORA Home">
+          <span class="brand-word">PORA</span>
+          <span class="brand-sub">Aegean &amp; Plant Goods</span>
+        </a>
+
+        <nav class="main-nav" aria-label="Primary Navigation">
+          <a href="#shop">Shop</a>
+          <a href="#materials">Why Real Sponges</a>
+          <a href="#ritual">Care Ritual</a>
+          <a href="#reviews">Reviews</a>
+          <a href="#faq">FAQ</a>
+        </nav>
+
+        <button class="cart-trigger" id="openCartBtn" aria-label="Open shopping bag">
+          <span>Bag</span>
+          <span class="cart-badge" id="cartBadge">0</span>
+        </button>
+      </div>
+    </header>
+
+    <main id="top">
+      <!-- Hero Section -->
+      <section class="hero">
+        <div class="container">
+          <div class="hero-top">
+            <div>
+              <span class="eyebrow">Aegean Sea &amp; Plant-Fiber Goods</span>
+              <h1 class="hero-title">
+                Better sponges for <em>water, soap,</em> and skin.
+              </h1>
+            </div>
+            <div class="hero-copy-col">
+              <p class="hero-sub">
+                Stop washing with petroleum foam that sheds microplastics and sours in a week.
+                PORA crafts sustainably harvested sea sponges and compostable plant-pulp
+                scrubbers that hold rich lather, rinse clean, and last for months.
+              </p>
+              <div class="hero-actions">
+                <a href="#shop" class="btn btn--primary">Shop the Collection</a>
+                <a href="#materials" class="btn btn--secondary">Material Guide</a>
+              </div>
+            </div>
+          </div>
+
+          <figure class="hero-media-frame" style="margin: 0">
+            <img
+              src="assets/images/hero-sponges.jpg"
+              alt="Sunlit Mediterranean travertine bathroom counter with a natural golden Aegean honeycomb sea sponge beside stoneware and a shallow bowl of clear water"
+              width="1600"
+              height="900"
+              fetchpriority="high"
+            />
+            <figcaption class="hero-caption-pill">
+              <span class="hero-caption-dot" aria-hidden="true"></span>
+              Kalymnos Harvest &middot; 36.95&deg; N, 26.98&deg; E
+            </figcaption>
+          </figure>
+
+          <div class="proof-strip" aria-label="Brand standards">
+            <div class="proof-item">
+              <div class="proof-value">0%</div>
+              <div class="proof-label">Synthetic polyurethane foam</div>
+            </div>
+            <div class="proof-item">
+              <div class="proof-value">6&ndash;12 mo</div>
+              <div class="proof-label">Average sea sponge lifespan</div>
+            </div>
+            <div class="proof-item">
+              <div class="proof-value">100%</div>
+              <div class="proof-label">Home-compostable plant scrubbers</div>
+            </div>
+            <div class="proof-item">
+              <div class="proof-value">4.9 &starf;</div>
+              <div class="proof-label">From 1,420+ daily swaps</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Product Collection -->
+      <section class="section" id="shop">
+        <div class="container">
+          <div class="catalog-header">
+            <div>
+              <span class="eyebrow">The Collection</span>
+              <h2 class="section-heading">Four honest tools for bath &amp; sink.</h2>
+            </div>
+
+            <div class="filter-bar" role="tablist" aria-label="Filter products by category">
+              <button class="filter-pill is-active" data-filter="all" role="tab" aria-selected="true">
+                All (4)
+              </button>
+              <button class="filter-pill" data-filter="bath" role="tab" aria-selected="false">
+                Bath &amp; Body
+              </button>
+              <button class="filter-pill" data-filter="kitchen" role="tab" aria-selected="false">
+                Kitchen
+              </button>
+              <button class="filter-pill" data-filter="skincare" role="tab" aria-selected="false">
+                Skincare
+              </button>
+              <button class="filter-pill" data-filter="heavy-duty" role="tab" aria-selected="false">
+                Heavy-Duty
+              </button>
+            </div>
+          </div>
+
+          <div class="product-grid" id="productGrid"></div>
+        </div>
+      </section>
+
+      <!-- Why Real Sponges (Dark Editorial Contrast) -->
+      <section class="band-dark" id="materials">
+        <div class="container">
+          <div class="comparison-grid">
+            <div>
+              <span class="eyebrow eyebrow--light">The Plastic Problem in Your Sink</span>
+              <h2 class="section-heading">Your old neon sponge outlives you in a landfill.</h2>
+              <p class="section-lead">
+                An average household tosses 20+ synthetic kitchen and bath sponges every year.
+                Every scrub releases microscopic plastic fibers into greywater&mdash;and dense
+                synthetic foam traps dampness that turns sour in days.
+              </p>
+
+              <div class="comparison-stat-callout">
+                <strong>20+ plastic blocks / yr</strong>
+                <p>
+                  Replaced by breathable sea capillaries, European wood pulp, walnut shell grit,
+                  and sun-dried Egyptian loofah gourds that return cleanly to the earth.
+                </p>
+              </div>
+            </div>
+
+            <div class="comparison-table-wrap">
+              <table class="comparison-table">
+                <thead>
+                  <tr>
+                    <th scope="col">Standard</th>
+                    <th scope="col" class="col-pora">PORA Natural</th>
+                    <th scope="col">Conventional Foam</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>Material</td>
+                    <td class="col-pora">Aegean sea fiber, wood cellulose &amp; luffa gourd</td>
+                    <td class="col-foam">Petroleum polyurethane &amp; nylon mesh</td>
+                  </tr>
+                  <tr>
+                    <td>Odor</td>
+                    <td class="col-pora">Open pores drain fast and air-dry clean</td>
+                    <td class="col-foam">Traps stagnant moisture and sours in days</td>
+                  </tr>
+                  <tr>
+                    <td>Texture</td>
+                    <td class="col-pora">Silky when wet; scrubs without micro-scratches</td>
+                    <td class="col-foam">Scratchy plastic fleece &amp; synthetic dyes</td>
+                  </tr>
+                  <tr>
+                    <td>End of Life</td>
+                    <td class="col-pora">100% biodegradable &amp; home-compostable</td>
+                    <td class="col-foam">Persists in landfills for centuries</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Care Ritual -->
+      <section class="section" id="ritual">
+        <div class="container">
+          <span class="eyebrow">Care Ritual</span>
+          <h2 class="section-heading">Treat a good sponge well and it returns the favor.</h2>
+          <p class="section-lead">
+            Natural fibers breathe differently than plastic foam. Three small habits extend every
+            sponge&rsquo;s life by months.
+          </p>
+
+          <div class="ritual-grid">
+            <article class="ritual-card">
+              <span class="ritual-num">STEP 01</span>
+              <h3>Soak &amp; Awaken</h3>
+              <p>
+                Natural sponges arrive crisp and dry to protect their structure. Run under warm
+                water for 10 seconds to watch the fibers bloom into full, cloud-like softness.
+              </p>
+            </article>
+
+            <article class="ritual-card">
+              <span class="ritual-num">STEP 02</span>
+              <h3>Press, Never Wring</h3>
+              <p>
+                After use, rinse until water runs clear and press firmly between your palms.
+                Twisting tears delicate sea capillaries; pressing keeps the weave springy.
+              </p>
+            </article>
+
+            <article class="ritual-card">
+              <span class="ritual-num">STEP 03</span>
+              <h3>Hang in Open Air</h3>
+              <p>
+                Rest on a slatted soap dish or hang by the braided hemp loop. Steady airflow keeps
+                every pore fresh without bleach or synthetic antibacterial coatings.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Customer Reviews -->
+      <section class="band-sand" id="reviews">
+        <div class="container">
+          <span class="eyebrow">Verified Swaps</span>
+          <h2 class="section-heading">Notes from kitchens &amp; showers.</h2>
+
+          <div class="reviews-grid">
+            <article class="review-card">
+              <div>
+                <div class="review-stars" aria-label="5 out of 5 stars">&starf;&starf;&starf;&starf;&starf;</div>
+                <blockquote class="review-quote">
+                  &ldquo;I switched our kitchen sink to the Walnut &amp; Cellulose Scrubber three
+                  months ago and haven&rsquo;t smelled that awful damp-sponge funk once. Cleans
+                  burnt tomato sauce off my Dutch oven effortlessly.&rdquo;
+                </blockquote>
+              </div>
+              <div class="review-author">
+                <span><strong>Nadia K.</strong> &middot; Portland</span>
+                <span>Walnut Scrubber</span>
+              </div>
+            </article>
+
+            <article class="review-card">
+              <div>
+                <div class="review-stars" aria-label="5 out of 5 stars">&starf;&starf;&starf;&starf;&starf;</div>
+                <blockquote class="review-quote">
+                  &ldquo;The Honeycomb Bath Sponge feels absurdly luxurious. Two swipes across an
+                  olive oil bar soap gives enough rich lather for a full shower.&rdquo;
+                </blockquote>
+              </div>
+              <div class="review-author">
+                <span><strong>Marcus T.</strong> &middot; Brooklyn</span>
+                <span>Honeycomb Bath</span>
+              </div>
+            </article>
+
+            <article class="review-card">
+              <div>
+                <div class="review-stars" aria-label="5 out of 5 stars">&starf;&starf;&starf;&starf;&starf;</div>
+                <blockquote class="review-quote">
+                  &ldquo;Taking off clay masks used to stain every washcloth I owned. The Silk
+                  Pore Duo wipes it off in ten seconds and rinses completely clean.&rdquo;
+                </blockquote>
+              </div>
+              <div class="review-author">
+                <span><strong>Elena R.</strong> &middot; Austin</span>
+                <span>Silk Pore Duo</span>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- FAQ -->
+      <section class="section" id="faq">
+        <div class="container">
+          <div class="faq-layout">
+            <div>
+              <span class="eyebrow">Questions</span>
+              <h2 class="section-heading">Harvest, care &amp; composting.</h2>
+              <p class="section-lead">
+                Everything you need to know about switching from petroleum foam to natural sea and
+                plant fibers.
+              </p>
+            </div>
+
+            <div class="faq-list">
+              <details class="faq-item" open>
+                <summary>
+                  Are your sea sponges sustainably harvested?
+                  <span class="faq-icon" aria-hidden="true">+</span>
+                </summary>
+                <p class="faq-answer">
+                  Yes. Our Aegean divers hand-cut each sponge cleanly above its attachment base
+                  rather than tearing it loose. That root remains anchored on the reef and
+                  regrows&mdash;often denser than before&mdash;within a few seasons.
+                </p>
+              </details>
+
+              <details class="faq-item">
+                <summary>
+                  Why does a natural sea sponge feel stiff when it arrives?
+                  <span class="faq-icon" aria-hidden="true">+</span>
+                </summary>
+                <p class="faq-answer">
+                  Dry sea fiber naturally contracts to protect its delicate structure in transit.
+                  The moment warm water hits it, the capillaries open and turn remarkably soft,
+                  plump, and springy.
+                </p>
+              </details>
+
+              <details class="faq-item">
+                <summary>
+                  How do I sanitize my sponges?
+                  <span class="faq-icon" aria-hidden="true">+</span>
+                </summary>
+                <p class="faq-answer">
+                  For plant cellulose and luffa scrubbers, toss them on the top rack of the
+                  dishwasher or boil for 3 minutes. For sea sponges, soak for 15 minutes in a cup
+                  of warm water with 1 tablespoon of baking soda or apple cider vinegar&mdash;never
+                  boil or bleach natural sea sponges.
+                </p>
+              </details>
+
+              <details class="faq-item">
+                <summary>
+                  How do I compost them at the end of their life?
+                  <span class="faq-icon" aria-hidden="true">+</span>
+                </summary>
+                <p class="faq-answer">
+                  Cut your retired cellulose, walnut, or luffa sponge into small strips and drop
+                  them straight into your compost bin or garden soil. Natural sea sponges are pure
+                  organic fibers and break down naturally in soil as well.
+                </p>
+              </details>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Newsletter -->
+      <section class="container">
+        <div class="newsletter-box">
+          <div>
+            <span class="eyebrow eyebrow--light">Dispatch</span>
+            <h2 class="section-heading" style="color: var(--ink-on-dark)">
+              Slow notes on simpler rituals.
+            </h2>
+            <p>
+              Occasional dispatches when fresh Aegean harvests land, plus 10% off your first
+              sponge bundle.
+            </p>
+          </div>
+
+          <form class="newsletter-form" id="newsletterForm">
+            <label for="newsletterEmail" class="sr-only">Email address</label>
+            <input
+              type="email"
+              id="newsletterEmail"
+              class="newsletter-input"
+              placeholder="you@domain.com"
+              required
+            />
+            <button type="submit" class="newsletter-submit">Join List</button>
+            <div class="newsletter-feedback" id="newsletterFeedback" aria-live="polite"></div>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-grid">
+          <div>
+            <div class="brand-word">PORA</div>
+            <p class="footer-tagline">
+              Tactile, plastic-free sponges for kitchen and bath. Harvested with restraint, built
+              to return to the earth.
+            </p>
+          </div>
+
+          <div class="footer-col">
+            <h4>Collection</h4>
+            <ul>
+              <li><a href="#shop">The Honeycomb Bath Sponge</a></li>
+              <li><a href="#shop">The Walnut &amp; Cellulose Scrubber</a></li>
+              <li><a href="#shop">The Silk Pore Facial Sponge</a></li>
+              <li><a href="#shop">The Cast-Iron &amp; Counter Brick</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-col">
+            <h4>Journal &amp; Care</h4>
+            <ul>
+              <li><a href="#materials">Why Real Sponges</a></li>
+              <li><a href="#ritual">3-Step Care Ritual</a></li>
+              <li><a href="#reviews">Verified Swaps</a></li>
+              <li><a href="#faq">Harvest &amp; Composting FAQ</a></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <span>&copy; 2026 PORA Goods. All rights reserved.</span>
+          <span>Plastic-free shipping &middot; Kalymnos &amp; European Plant Fibers</span>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Backdrop Overlay -->
+    <div class="overlay" id="overlay" aria-hidden="true"></div>
+
+    <!-- Product Quick-View Modal -->
+    <div
+      class="modal"
+      id="productModal"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="modalTitle"
+      aria-hidden="true"
+    >
+      <div class="modal-grid">
+        <div class="modal-media">
+          <img id="modalImg" src="" alt="" />
+        </div>
+        <div class="modal-content">
+          <button class="icon-close" id="closeModalBtn" aria-label="Close product details">
+            &times;
+          </button>
+          <span class="eyebrow" id="modalCategory"></span>
+          <div class="product-head" style="margin-top: 0.65rem">
+            <h3 class="product-title" id="modalTitle" style="font-size: 2rem"></h3>
+            <span class="product-price" id="modalPrice" style="font-size: 1.2rem"></span>
+          </div>
+          <p class="product-subtitle" id="modalSubtitle"></p>
+          <p class="product-desc" id="modalDesc" style="margin-bottom: 0.75rem"></p>
+          <div class="product-spec-line" id="modalSpec" style="margin-bottom: 0.75rem"></div>
+          <div class="modal-pills" id="modalPills"></div>
+          <div class="modal-care">
+            <strong>Care Note:</strong> <span id="modalCare"></span>
+          </div>
+          <button class="btn btn--primary btn--full" id="modalAddBtn">Add to Bag</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Slide-Over Shopping Bag Drawer -->
+    <aside
+      class="drawer"
+      id="cartDrawer"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="cartDrawerTitle"
+      aria-hidden="true"
+    >
+      <div class="drawer-header">
+        <h2 id="cartDrawerTitle">Your Bag</h2>
+        <button class="icon-close" style="position: static" id="closeCartBtn" aria-label="Close bag">
+          &times;
+        </button>
+      </div>
+
+      <div class="shipping-meter">
+        <div id="shippingMessage">Add $45 more for free carbon-neutral shipping.</div>
+        <div class="shipping-bar">
+          <div class="shipping-bar-fill" id="shippingBarFill"></div>
+        </div>
+      </div>
+
+      <div class="drawer-body" id="cartItems"></div>
+
+      <div class="drawer-footer">
+        <div class="subtotal-row">
+          <span>Subtotal</span>
+          <strong id="cartSubtotal">$0</strong>
+        </div>
+        <button class="btn btn--primary btn--full" id="checkoutBtn">
+          Proceed to Plastic-Free Checkout
+        </button>
+        <div class="checkout-notice" id="checkoutNotice" aria-live="polite"></div>
+      </div>
+    </aside>
+
+    <!-- Live Toast -->
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+    <script src="app.js"></script>
+  </body>
+</html>
